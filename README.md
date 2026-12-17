@@ -31,10 +31,22 @@ Throwaway accounts for exploring the app. Please don't change passwords or delet
 
 ## Screenshots
 
-<!-- add screenshot: login page -->
-<!-- add screenshot: student dashboard -->
-<!-- add screenshot: new grievance with AI auto-classify -->
-<!-- add screenshot: staff queue with AI resolution draft -->
+### Login
+![Login](docs/screenshots/login.png)
+
+### AI Classification Preview
+![AI Classification Preview](docs/screenshots/ai-classify.png)
+
+### Student Dashboard
+![Student Dashboard](docs/screenshots/student-dashboard.png)
+
+### Grievance Resolution Timeline
+![Grievance Timeline](docs/screenshots/timeline.png)
+
+### Staff Dashboard
+![Staff Dashboard](docs/screenshots/staff-dashboard.png)
+
+<!-- TODO: add docs/screenshots/staff-rag.png (staff queue with an expanded AI RAG resolution draft) -->
 
 ---
 
