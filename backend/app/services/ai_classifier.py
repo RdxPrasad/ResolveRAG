@@ -46,9 +46,11 @@ PRIORITY DETERMINATION GUIDELINES:
 
 INSTRUCTIONS:
 1. Match department_id and category_id with the provided list. If none fit, return null.
-2. Provide a short reasoning (1-2 sentences) explaining the choice.
-3. Provide a clear, professional suggested_title (4-8 words).
+2. Provide reasoning in a maximum of 2 short sentences.
+3. Provide a professional suggested_title containing 4-8 words.
 4. Assign a confidence_score between 0.0 and 1.0.
+5. Do not include explanations outside the JSON object.
+6. Keep every response field concise.
 
 You must respond STRICTLY with a valid JSON object matching this schema:
 {{
@@ -70,6 +72,7 @@ You must respond STRICTLY with a valid JSON object matching this schema:
         ],
         model="qwen/qwen3.8-27b",
         temperature=0.1,
+        max_tokens=400 ,
         response_format={"type": "json_object"}
     )
 
