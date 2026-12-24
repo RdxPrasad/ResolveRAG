@@ -10,6 +10,7 @@ import NewGrievance from "./pages/NewGrievance";
 import GrievanceDetail from "./pages/GrievanceDetail";
 import StaffDashboard from "./pages/StaffDashboard";
 import StaffQueue from "./pages/StaffQueue";
+import AdminDashboard from "./pages/AdminDashboard";
 
 export default function App() {
   return (
@@ -84,27 +85,18 @@ export default function App() {
             }
           />
 
-          {/* Admin Route */}
+          {/* Admin Routes */}
           <Route
             path="/admin"
             element={
               <ProtectedRoute allowedRoles={["admin"]}>
-                <AppShell breadcrumb="Overview">
-                  <div className="bg-[var(--bg-surface)] rounded-2xl border border-[var(--border-default)] p-8 text-center">
-                    <p className="font-mono text-xs text-[var(--accent)] uppercase mb-1">
-                      § Coming in Phase 3
-                    </p>
-                    <h2 className="text-xl font-bold text-[var(--text-primary)]">
-                      Admin Dashboard
-                    </h2>
-                    <p className="text-sm text-[var(--text-muted)] mt-1">
-                      Users, Departments, Categories & RAG Policy Library management.
-                    </p>
-                  </div>
+                <AppShell breadcrumb="Administration">
+                  <AdminDashboard />
                 </AppShell>
               </ProtectedRoute>
             }
           />
+
         </Routes>
       </BrowserRouter>
     </ToastProvider>
