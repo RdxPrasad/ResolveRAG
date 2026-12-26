@@ -161,6 +161,16 @@ class PolicyDocumentResponse(BaseModel):
     class Config:
         from_attributes = True
 
+class PolicyDocumentListItem(BaseModel):
+    id: int
+    title: str
+    department_id: Optional[int] = None
+    department_name: Optional[str] = None
+    uploaded_by: Optional[int] = None
+    uploader_name: Optional[str] = None
+    chunk_count: int = 0
+    created_at: datetime
+
 class RetrievedPolicyContext(BaseModel):
     document_title: str
     content: str
